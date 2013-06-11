@@ -1,3 +1,3 @@
 Welcome to the fpm-cookery wiki!
 
-* [Recipe Examples](Recipe-Examples)
+* [[Recipe-Examples|Recipe-Examples]]
