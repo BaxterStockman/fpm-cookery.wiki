@@ -1,7 +1,7 @@
 # OS specific build actions
 In the case of needing to perform OS specific build or install action you can use Facts.plaform.
 
-```FPM::Cookery::Facts.platform```
+`FPM::Cookery::Facts.platform`
 
 ```def install
   case Facts.platform
@@ -11,4 +11,5 @@ In the case of needing to perform OS specific build or install action you can us
     etc('init.d').install_p workdir('graylog2-server.initd'), 'graylog2-server'
     etc('default').install_p workdir('graylog2-server.confd'), 'graylog2-server'
   end
-end```
+end
+```
