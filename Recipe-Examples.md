@@ -1,4 +1,32 @@
-# OS specific build actions
+# Recipe metadata
+Each recipe should have the following metadata located at the stop of the file. Ex:
+```
+class Beanstalkd < FPM::Cookery::Recipe
+description 'A simple, fast work queue'
+
+name 'beanstalkd'
+version '1:1.5.0'
+homepage 'http://kr.github.com/beanstalkd/'
+```
+
+## class
+Name of the class recipe
+
+## description
+A brief description of the recipe
+
+## name
+The name of your package. 
+
+## version
+The package version 
+
+## homepage
+The URL of the hosted source
+
+# Install / Build
+## OS specific build actions
+### Facts.platorm
 In the case of needing to perform OS specific build or install action you can use Facts.plaform.
 
 `FPM::Cookery::Facts.platform`
