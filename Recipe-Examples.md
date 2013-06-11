@@ -1,6 +1,6 @@
 # Recipe metadata
 Each recipe should have the following metadata located at the stop of the file. Ex:
-```
+```ruby
 class Beanstalkd < FPM::Cookery::Recipe
 description 'A simple, fast work queue'
 name 'beanstalkd'
