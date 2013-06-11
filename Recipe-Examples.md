@@ -9,19 +9,19 @@ version '1:1.5.0'
 homepage 'http://kr.github.com/beanstalkd/'
 ```
 
-## class
+### class
 Name of the class recipe
 
-## description
+### description
 A brief description of the recipe
 
-## name
+### name
 The name of your package. 
 
-## version
+### version
 The package version 
 
-## homepage
+### homepage
 The URL of the hosted source
 
 # Install / Build
