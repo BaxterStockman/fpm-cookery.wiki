@@ -5,7 +5,7 @@ _A prioritized wishlist of refactorings/changes to try and make fpm-cookery fitt
 fpm-cookery has immense potential for becoming _the tool_ to create omnibus-style packages. For that to happen I think some changes are needed.
 
 * Omnibus shouldn't require a separate recipie for the omnibus package. It should be a build-time decision to make a regular or omnibus package - and a feature of the definition to support it or not.
-* Each part of the omnibus should be a full top-level project, a directory. Right now you need to keep all your components inside your project which isn't very DRY
+* Each part of the omnibus should be a full top-level project, a directory. Right now you need to keep all your components inside your project which isn't very DRY. This would also enable linking in git submodules
 * Omnibus deps list should be possible to specify on the command line
 
 ### Provide some form of a Vagrant-based 'build lab'
