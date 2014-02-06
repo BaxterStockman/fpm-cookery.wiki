@@ -10,10 +10,14 @@ fpm-cookery has immense potential for becoming _the tool_ to create omnibus-styl
 
 I'm about to make an example definition tree showcasing these concepts, will link it here when it is finished.
 
+### Make it possible/document how to extend a recipe
+
+It would be nice to be able to extend a recipe to override some attributes with your local values or even provide your own method. I'm not sure what is needed to do this, I tried a while ago but failed due to lack of Ruby foo :-)
+
 ### Provide some form of a Vagrant-based 'build lab'
 
 For easing bulids across systems and getting users up and running quicker this would be nice. There is already a lot of code available that does similar things, the best would probably be to use code from omnibus-ruby https://github.com/opscode/omnibus-ruby/blob/master/lib/omnibus/templates/Vagrantfile.erb. That is Apache licensed, don't know if it is compatible.
 
-### Make it possible/document how to extend a recipe
+### Set up a real CI env, build and publish binaries
 
-It would be nice to be able to extend a recipe to override some attributes with your local values or even provide your own method. I'm not sure what is needed to do this, I tried a while ago but failed due to lack of Ruby foo :-)
+This would *really* get attention to the project. I'd be able to set it up once I've familiarized myself a bit more with bintray - it is looking ideal for this as it can handle uploads via API and exposes uploaded packages as apt/yum repos
