@@ -1,0 +1,3 @@
+_A wishlist of refactorings/changes to try and make fpm-cookery fitter, happier & more productive. I'll work (veeery slowly) on these myself but I'm just learning Ruby so it will take time - or not even happen at all. Free to grab this and run!_
+
+Will be adding stuff here...
