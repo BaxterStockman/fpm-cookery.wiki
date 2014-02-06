@@ -1,3 +1,3 @@
 _A wishlist of refactorings/changes to try and make fpm-cookery fitter, happier & more productive. I'll work (veeery slowly) on these myself but I'm just learning Ruby so it will take time - or not even happen at all. Free to grab this and run!_
 
-Will be adding stuff here...
+* Provide some form of a Vagrant-based 'build lab' for easing bulids across systems and getting users up and running quicker. There is already a lot of code available that does similar things, the best would probably be to use code from omnibus-ruby https://github.com/opscode/omnibus-ruby/blob/master/lib/omnibus/templates/Vagrantfile.erb. That is Apache licensed, don't know if it is compatible.
