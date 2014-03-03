@@ -15,6 +15,12 @@ I'm about to make an example definition tree showcasing these concepts, will lin
 
 It would be nice to be able to extend a recipe to override some attributes with your local values or even provide your own method. I'm not sure what is needed to do this, I tried a while ago but failed due to lack of Ruby foo :-)
 
+### Model or document something around two possible "bulid modes"
+
+When running fpm-cookery in CI I have two distinct needs. First, I need to be able to consistently build whatever version I currently manage for my infrastructure. Everyting needed for this should be downloaded once, then built as many times I need with as little as possible external depenencies (like downloads ...) from that point.
+
+The second need is to build whatever is the next version, or the "latest version". This is to be able to keep track of moving components and automatically test newer releases than the current managed one.
+
 ### Provide some form of a Vagrant-based 'build lab'
 
 For easing bulids across systems and getting users up and running quicker this would be nice. There is already a lot of code available that does similar things, the best would probably be to use code from omnibus-ruby https://github.com/opscode/omnibus-ruby/blob/master/lib/omnibus/templates/Vagrantfile.erb. That is Apache licensed, don't know if it is compatible.
