@@ -1,5 +1,8 @@
 #### Pages
 
+ - [[Home]]
+ - [[Recipe Specification|Recipe-Specification]]
+
 #### Sources
 
  - [git|Sources-Git]
