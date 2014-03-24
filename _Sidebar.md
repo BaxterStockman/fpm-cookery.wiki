@@ -5,8 +5,10 @@
  - [[Wishlist|wishlist]]
 
 #### Sources
-
+ 
+ - [[curl|Sources-Curl]]
  - [[git|Sources-Git]]
  - [[hg|Sources-Hg]]
- - [[tar.bz2|Sources-Tar-Bz]]
-
+ - [[local|Sources-Local]]
+ - [[noop|Sources-Noop]]
+ - [[svn|Sources-SVN]]
