@@ -2,6 +2,7 @@
 
  - [[Home]]
  - [[Recipe Specification|Recipe-Specification]]
+ - [[Wishlist|wishlist]]
 
 #### Sources
 

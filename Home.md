@@ -1,4 +1,3 @@
 Welcome to the fpm-cookery wiki!
 
-* [[Recipe-Specification|Recipe-Specification]]
-* [[Wishlist|wishlist]]
+Here you find good docs on how to use FPM Cookery. Human readable text in an ocean of ruby metaprogramming.
