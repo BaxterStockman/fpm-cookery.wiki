@@ -1,13 +1,40 @@
 # Recipe metadata
-Each recipe should have the following metadata located at the stop of the file. Example:
-```ruby
-class Beanstalkd < FPM::Cookery::Recipe
-  description 'A simple, fast work queue'
-  name 'beanstalkd'
-  version '1:1.5.0'
-  homepage 'http://kr.github.com/beanstalkd/'
-```
+
+<table>
+  <caption>Recipe attributes</caption>
+  <thead>
+    <tr>
+      <th>attribute</th>
+      <th>data sort</th>
+      <th>mode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<table>
+  <caption>Methods</caption>
+  <thead>
+    <tr>
+      <th>methods</th>
+      <th>data sort</th>
+      <th>mode</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
 ### ruby class name
+
 This gives the recipe name
 
 ### description
@@ -24,17 +51,17 @@ The URL of the hosted source
 
 ### config_files
 
-WRITE DOCS
-
-### epoch
 
 An alternative way of setting a package epoch. Defaults to the first epoch (1). Hint: use real versions instead - unless you write a bad package and want to 'bump' the version of the package in the package manager (but not changing the actual software).
 
 ### MOREEE! Please write docs
 
 # Install / Build
+
 ### OS specific build actions
+
 #### Facts.platform
+
 In the case of needing to perform OS specific build or install action you can use Facts.platform.
 
 `FPM::Cookery::Facts.platform`
