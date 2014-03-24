@@ -1,4 +1,3 @@
-
 Each recipe should have the following metadata located at the stop of the file. Example:
 
 ```ruby
