@@ -1,7 +1,5 @@
-# Recipe metadata
-
 <table>
-  <caption>Recipe attributes</caption>
+  <caption>Package attributes</caption>
   <thead>
     <tr>
       <th>attribute</th>
@@ -143,25 +141,129 @@
       <td>rw</td>
       <td>DOCUMENT MEEEEE</td>
     </tr>
+    <tr>
+      <td>build_depends</td>
+      <td>name list / string list</td>
+      <td>rw</td>
+      <td>A list of packages that the build depends on as a list of strings. FPM-Cookery will ensure these packages are installed before trying to perform the build of the source.</td>
+    </tr>
+    <tr>
+      <td>config_files</td>
+      <td>path list / string list</td>
+      <td>rw</td>
+      <td>A list of config files, relative to the source directory. DEB packages enjoy this list particularly, but RPM packages don't care much.</td>
+    </tr>
+    <tr>
+      <td>conflicts</td>
+      <td>name list / string list</td>
+      <td>rw</td>
+      <td>The list of packages that cannot be installed at the same time as the current package. Write this to instruct the package manager to be strong and wary and guard against the packages in the list.</td>
+    </tr>
+    <tr>
+      <td>depends</td>
+      <td>name list / string list</td>
+      <td>rw</td>
+      <td>A list of packages that have to be present before this package can be installed.</td>
+    </tr>
+    <tr>
+      <td>exclude</td>
+      <td>path list / string list</td>
+      <td>rw</td>
+      <td>A list of files from the source folder that are not to be included in the final package. Useful for removing folders that other packages have already provided or by avoiding special cases in the `install` specification.</td>
+    </tr>
+    <tr>
+      <td>patches</td>
+      <td>name list / string list</td>
+      <td>rw</td>
+      <td>A list of packages that have their data modified by this package</td>
+    </tr>
+    <tr>
+      <td>provides</td>
+      <td>name list / string list</td>
+      <td>rw</td>
+      <td>A list of names that this package 'makes so'. By default the `name` is provided, but you can further specify package names in this list.</td>
+    </tr>
+    <tr>
+      <td>replaces</td>
+      <td>name list / string list</td>
+      <td>rw</td>
+      <td>A list of packages that this package replaces, i.e. packages that are first uninstalled before this package is installed.</td>
+    </tr>
+    <tr>
+      <td>omnibus_recipes</td>
+      <td>w00t</td>
+      <td>rw</td>
+      <td>DOCUMENT MEEEE</td>
+    </tr>
+    <tr>
+      <td>omnibus_additional_paths</td>
+      <td>w00t</td>
+      <td>rw</td>
+      <td>DOCUMENT MEEEE</td>
+    </tr>
+    <tr>
+      <td>chain_recipes</td>
+      <td>w00t</td>
+      <td>rw</td>
+      <td>DOCUMENT MEEEE</td>
+    </tr>
+    <tr>
+      <td>directories</td>
+      <td>w00t</td>
+      <td>rw</td>
+      <td>DOCUMENT MEEEE</td>
+    </tr>
   </tbody>
 </table>
 
 <hr />
 
 <table>
-  <caption>Methods</caption>
+  <caption>FPM Cookery methods</caption>
   <thead>
     <tr>
       <th>methods</th>
       <th>data sort</th>
       <th>mode</th>
+      <th>description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>`#workdir=`</td>
+      <td>string, turned into a `Path`</td>
+      <td>w</td>
+      <td>Write to this to set the workdir - defaults to the same directory that recipe.rb is in</td>
+    </tr>
+    <tr>
+      <td>`#tmp_root=`</td>
+      <td>string, turned into a `Path`</td>
+      <td>w</td>
+      <td>Write to this to set the location where temporary work directories can be created - defaults to the same directory that recipe.rb is in</td>
+    </tr>
+    <tr>
+      <td>`#cachedir=`</td>
+      <td>string, turned into a `Path`</td>
+      <td>w</td>
+      <td>Where to download the source to. The directory that is used before `#builddir=`.</td>
+    </tr>
+    <tr>
+      <td>`#destdir=`</td>
+      <td>string, turned into a `Path`</td>
+      <td>w</td>
+      <td>Write to this to set the destination directory, i.e. to where the installed files are placed. The step before the `#pkgdir=` and after `#builddir=`. Defaults to a location in `#tmp_dir=`.</td>
+    </tr>
+    <tr>
+      <td>`#builddir=`</td>
+      <td>string, turned into a `Path`</td>
+      <td>w</td>
+      <td>Write to this to set the build dir - this is where the source is built to. The step before `#destdir=` and after `#cache=`. Defaults to a location in `#tmp_dir=`.</td>
+    </tr>
+    <tr>
+      <td>`#pkgdir=`</td>
+      <td>string, turned into a `Path`</td>
+      <td>w</td>
+      <td>There to place the final `.{rpm,deb,gem,..}`</td>
     </tr>
   </tbody>
 </table>
