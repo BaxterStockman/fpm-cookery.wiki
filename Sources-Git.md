@@ -38,6 +38,6 @@ Specifies the branch to fetch from git, from `refs/heads/*`
 
 Checks out `origin/HEAD`.
 
-#### submodule [bool]
+#### `submodule` [bool]
 
 Make 'true' if you want to have fpm run `git submodule update --init`.
