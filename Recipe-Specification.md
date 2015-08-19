@@ -127,13 +127,13 @@
       <td>omnibus_package</td>
       <td>string</td>
       <td>rw</td>
-      <td>DOCUMENT MEEEEE</td>
+      <td>Enable packaging of multiple recipes into a single artifact</td>
     </tr>
     <tr>
       <td>omnibus_dir</td>
       <td>string</td>
       <td>rw</td>
-      <td>DOCUMENT MEEEEE</td>
+      <td>Base directory to package</td>
     </tr>
     <tr>
       <td>chain_package</td>
@@ -193,11 +193,11 @@
       <td>omnibus_recipes</td>
       <td>w00t</td>
       <td>rw</td>
-      <td>DOCUMENT MEEEE</td>
+      <td>List of child recipes to call before packaging operations</td>
     </tr>
     <tr>
       <td>omnibus_additional_paths</td>
-      <td>w00t</td>
+      <td>name list / string list</td>
       <td>rw</td>
       <td>DOCUMENT MEEEE</td>
     </tr>
