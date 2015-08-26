@@ -118,12 +118,6 @@
       <td>The license of the software being packaged.</td>
     </tr>
     <tr>
-      <td>license</td>
-      <td>string</td>
-      <td>rw</td>
-      <td>The license of the software being packaged.</td>
-    </tr>
-    <tr>
       <td>omnibus_package</td>
       <td>string</td>
       <td>rw</td>
