@@ -133,7 +133,7 @@
       <td>chain_package</td>
       <td>string</td>
       <td>rw</td>
-      <td>DOCUMENT MEEEEE</td>
+      <td>[#30](https://github.com/bernd/fpm-cookery/pull/30)</td>
     </tr>
     <tr>
       <td>build_depends</td>
@@ -199,7 +199,7 @@
       <td>chain_recipes</td>
       <td>w00t</td>
       <td>rw</td>
-      <td>DOCUMENT MEEEE</td>
+      <td>[#30](https://github.com/bernd/fpm-cookery/pull/30)</td>
     </tr>
     <tr>
       <td>directories</td>
