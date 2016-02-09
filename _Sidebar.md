@@ -12,3 +12,4 @@
  - [[local|Sources-Local]]
  - [[noop|Sources-Noop]]
  - [[svn|Sources-SVN]]
+ - [[directory|Sources-Directory]]
