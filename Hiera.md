@@ -7,7 +7,7 @@ package builds by:
   - Selectively overriding particular recipe attributes for different platforms,
     software versions, etc., and
   - Staying DRY by reusing data via the [`hiera` and `scope` interpolation
-    methods](#Interpolation in Data Files)
+    methods](#interpolation-in-data-files)
 
 ### Configuring Hiera
 
@@ -28,7 +28,7 @@ end
 **Note**: as for all [path-related methods](Recipe-Specification#Build
 Structure), there is a `#datadir=` method on instances of a recipe class.
 However, part of the instance initialization process involves [calling
-`#apply`](#Automatic Application of Hiera Data), which will configure the
+`#apply`](#automatic-application-of-hiera-data), which will configure the
 instance according to the data files in the current `datadir`; any changes to
 `datadir` after this point will not automatically reconfigure the instance.
 
